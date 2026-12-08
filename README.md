@@ -2,7 +2,7 @@
 
 **Founder & CEO, [Nexus Digital Technologies](https://tokennexus.net)** · Los Angeles ⇄ Beijing
 
-I help developers and enterprises use leading open-weight AI models — **Kimi, GLM, DeepSeek, Qwen** — through one OpenAI-compatible API, and I help AI data center (AIDC) projects in North America find GPU infrastructure, capacity and financing partners.
+I help enterprises and AI platforms use leading open-weight AI models — **Kimi, GLM, DeepSeek, Qwen** — through one OpenAI-compatible API, and I help AI data center (AIDC) projects in North America find GPU infrastructure, capacity and financing partners.
 
 ### What I work on
 
@@ -25,7 +25,7 @@ I help developers and enterprises use leading open-weight AI models — **Kimi, 
 
 刘阳，Nexus Digital 创始人兼 CEO，往返洛杉矶与北京。
 
-- **TokenNexus API**：一个兼容 OpenAI 格式的接口，调用 Kimi、GLM、DeepSeek、Qwen 等主流开源大模型
+- **TokenNexus API**：面向企业客户，一个兼容 OpenAI 格式的接口调用 Kimi、GLM、DeepSeek、Qwen 等主流开源大模型
 - **Token 工厂**：为企业提供开源模型的私有化部署与推理优化
 - **算力基础设施**：GPU 裸金属租赁、北美 AIDC 资源对接与项目融资合作
 
